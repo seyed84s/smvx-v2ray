@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "username": "ali",
+      "password": "123",
+      "configs": [
+        {
+          "name": "NL",
+          "config_string": "vless://0c0fe627-a959-4f05-973d-4eadeba087da@snapp.ir:80?encryption=none&security=none&type=ws&host=psr.smcx.ir&path=%2F#p80-smv",
+          "location": "Nl"
+        }
+      ]
+    }
+  ]
+}
